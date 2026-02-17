@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uttara Pet Care & Grooming Center</title>
+    <style>
+        /* Modern, colorful CSS */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #74b9ff, #a29bfe);
+            color: #2d3436;
+        }
+        header {
+            background: linear-gradient(90deg, #fd79a8, #fdcb6e);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        nav {
+            margin-top: 10px;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #2d3436;
+        }
+        .hero {
+            background: url('https://via.placeholder.com/1200x400/00cec9/ffffff?text=Happy+Pets') no-repeat center/cover;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.4);
+        }
+        .hero h1 {
+            position: relative;
+            z-index: 1;
+            font-size: 3em;
+            animation: fadeIn 2s;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        section {
+            padding: 50px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+        .service {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            width: 300px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .service:hover {
+            transform: translateY(-10px);
+        }
+        .service h3 {
+            color: #fd79a8;
+        }
+        .about, .contact {
+            background: #f8f9fa;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        footer {
+            background: #2d3436;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        @media (max-width: 768px) {
+            .services {
+                flex-direction: column;
+                align-items: center;
+            }
+            .hero h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Uttara Pet Care & Grooming Center</h1>
+        <nav>
+            <a href="#services">Services</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    
+    <section class="hero">
+        <h1>Your Pets' Home Away from Home in Uttara, Dhaka</h1>
+    </section>
+    
+    <section id="services" class="services">
+        <div class="service">
+            <h3>Grooming</h3>
+            <p>Professional bathing, trimming, and styling for all breeds.</p>
+        </div>
+        <div class="service">
+            <h3>Pet Sitting</h3>
+            <p>Trusted care for your pets while you're away.</p>
+        </div>
+        <div class="service">
+            <h3>Veterinary Care</h3>
+            <p>Basic health check-ups and vaccinations.</p>
+        </div>
+        <div class="service">
+            <h3>Training</h3>
+            <p>Obedience and behavior training classes.</p>
+        </div>
+    </section>
+    
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>Located in the heart of Uttara, Dhaka, Uttara Pet Care & Grooming Center is dedicated to providing top-notch care for your furry friends. Our team of experts ensures every pet leaves happy and healthy.</p>
+    </section>
+    
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <p>Address: Uttara, Dhaka, Bangladesh</p>
+        <p>Phone: +880 1234-567890</p>
+        <p>Email: info@uttarapetcare.com</p>
+    </section>
+    
+    <footer>
+        <p>&copy; 2023 Uttara Pet Care & Grooming Center. All rights reserved.</p>
+    </footer>
+</body>
+</html>
